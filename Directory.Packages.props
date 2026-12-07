@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Arbiter.CommandQuery" Version="7.1.2" />
-    <PackageVersion Include="Arbiter.CommandQuery.Endpoints" Version="6.15.1" />
+    <PackageVersion Include="Arbiter.CommandQuery.Endpoints" Version="7.1.2" />
     <PackageVersion Include="Arbiter.CommandQuery.EntityFramework" Version="7.1.2" />
     <PackageVersion Include="Arbiter.Communication" Version="6.15.1" />
     <PackageVersion Include="Arbiter.Components" Version="7.1.2" />
