@@ -7,7 +7,7 @@
     <PackageVersion Include="Arbiter.CommandQuery" Version="7.1.3" />
     <PackageVersion Include="Arbiter.CommandQuery.Endpoints" Version="7.1.3" />
     <PackageVersion Include="Arbiter.CommandQuery.EntityFramework" Version="7.1.3" />
-    <PackageVersion Include="Arbiter.Communication" Version="7.1.2" />
+    <PackageVersion Include="Arbiter.Communication" Version="7.1.3" />
     <PackageVersion Include="Arbiter.Components" Version="7.1.3" />
     <PackageVersion Include="Arbiter.Dispatcher.Client" Version="7.1.3" />
     <PackageVersion Include="Arbiter.Dispatcher.Server" Version="7.1.2" />
