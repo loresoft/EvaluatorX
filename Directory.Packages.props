@@ -11,7 +11,7 @@
     <PackageVersion Include="Arbiter.Components" Version="7.1.4" />
     <PackageVersion Include="Arbiter.Dispatcher.Client" Version="7.1.4" />
     <PackageVersion Include="Arbiter.Dispatcher.Server" Version="7.1.3" />
-    <PackageVersion Include="Arbiter.Health" Version="7.1.3" />
+    <PackageVersion Include="Arbiter.Health" Version="7.1.4" />
     <PackageVersion Include="Arbiter.OpenTelemetry.Server" Version="7.1.3" />
     <PackageVersion Include="AspNet.Security.OAuth.GitHub" Version="10.1.0" />
     <PackageVersion Include="AssemblyMetadata.Generators" Version="2.2.0" />
