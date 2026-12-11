@@ -4,7 +4,7 @@
     <CentralPackageTransitivePinningEnabled>false</CentralPackageTransitivePinningEnabled>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Arbiter.CommandQuery" Version="7.1.4" />
+    <PackageVersion Include="Arbiter.CommandQuery" Version="7.2.0" />
     <PackageVersion Include="Arbiter.CommandQuery.Endpoints" Version="7.1.4" />
     <PackageVersion Include="Arbiter.CommandQuery.EntityFramework" Version="7.1.4" />
     <PackageVersion Include="Arbiter.Communication" Version="7.1.4" />
